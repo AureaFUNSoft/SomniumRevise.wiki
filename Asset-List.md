@@ -64,3 +64,7 @@ SFX
 - [ ] Apply
 - [ ] Select
 - [ ] Cancel
+
+Sprites
+- [ ] Game Icon
+- [ ] Game Title
