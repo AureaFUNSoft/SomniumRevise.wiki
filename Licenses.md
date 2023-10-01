@@ -1,6 +1,6 @@
 All code and assets are free to use.
 
-But be aware that some assets are created using third party software, please read their term of use before using it:
+But be aware that some assets were created using third party software, please read their term of use before using it:
 
 1. VRoid ToS : [READ HERE](https://vroid.com/en/studio/guidelines) <br />
    Assets: [Testa](https://github.com/AureaFUNSoft/SomniumRevise/tree/main/models/Testa)
