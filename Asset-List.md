@@ -1,4 +1,4 @@
-Character
+### Character
 - [x] Testa (placeholder?)
 - [ ] Testa battle mode
 - [ ] NPCs
