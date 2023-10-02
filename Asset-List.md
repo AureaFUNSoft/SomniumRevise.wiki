@@ -1,9 +1,9 @@
-### Character
+## Character
 - [x] Testa (placeholder?)
 - [ ] Testa battle mode
 - [ ] NPCs
 
-Animations
+## Animations
 - [x] Idle
 - [x] Run
 - [ ] Walk
@@ -13,7 +13,7 @@ Animations
 - [ ] Battle-Slash3
 - [ ] Cast Magic
 
-Maps
+## Maps
 - [ ] Town Section 1 - School
 - [ ] Town Section 2 - Shopping Area
 - [ ] Town Section 3 - Park
@@ -26,13 +26,13 @@ Maps
 - [ ] Biome 3 - Forest
 - [ ] Biome 4 - ??
 
-Animations Sets and skeleton - Enemy
+## Animations Sets and skeleton - Enemy
 - [ ] Melee Sworder - Humanoid
 - [ ] Gunner - Humanoid
 - [ ] Dog
 - [ ] Turret
 
-Skins - Enemy
+## Skins - Enemy
 - [ ] Melee Sworder - Biome 1
 - [ ] Melee Sworder - Biome 2
 - [ ] Melee Sworder - Biome 3
@@ -42,29 +42,29 @@ Skins - Enemy
 - [ ] Gunner - Biome 3
 etc....
 
-UI
+## UI
 - [ ] Main Menu
 - [ ] Settings Menu
 - [ ] Minimap
 
-VFX
+## VFX
 - [ ] MC Magic 1
 - [ ] MC Magic 2
 - [ ] MC Magic 3
 
-BGM
+## BGM
 - [ ] Main Menu
 - [ ] Town 1
 - [ ] Town 2
 - [ ] Biome 1
 - [ ] Biome 2
 
-SFX
+## SFX
 - [ ] Navigate Menu
 - [ ] Apply
 - [ ] Select
 - [ ] Cancel
 
-Sprites
+## Sprites
 - [ ] Game Icon
 - [ ] Game Title
