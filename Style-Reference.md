@@ -1,5 +1,5 @@
-The game is heavily inspired by Honkai Star Rail and Genshin Impact.</br>
-The Art Style will be an Anime Style similar to those game.
+The game is heavily inspired by Honkai Star Rail and Genshin Impact.<br />
+The Art Style will be an Anime Style similar to those game.<br />
 You can click image below to watch the gameplay video in youtube.
 
 ## Honkai Star Rail
